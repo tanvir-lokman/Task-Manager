@@ -1,0 +1,96 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    min-height: 700px;
+    background-color: bisque;
+    font-family: roboto;
+}
+
+H1 {
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+#container {
+    border: 2px solid none;
+    background-color: rgb(246, 169, 234);
+    padding: 30px 40px;
+    border-radius: 14px;
+    width: 500px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+#input-containerr {
+    padding: 10px;
+    padding-right: 120px;
+    border: 3px solid rgb(0, 0, 0);
+    border-radius: 8px;
+    font-size: smaller;
+    margin-bottom: 20px;
+
+
+}
+
+#btn {
+    padding: 8px 10px;
+    border-radius: 6px;
+    margin-left: 35px;
+    color: white;
+    background-color: black;
+    cursor: pointer;
+    border: 3px solid rgba(255, 142, 4, 0.795);
+    transition: 3s ease-in;
+
+
+}
+
+#btn:hover {
+    border: none;
+
+
+}
+
+#taskList {
+
+    list-style: none;
+    padding: 0;
+
+}
+
+.task-done {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 0;
+    border-bottom: 2px dotted #000000;
+}
+
+.check {
+    color: rgb(196, 60, 114);
+    font-size: 22px;
+    width: 40px;
+
+}
+
+.text {
+    flex: 1;
+    text-align: center;
+    font-weight: 500;
+}
+
+.remove {
+    background: #ef2677;
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
